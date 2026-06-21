@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numiq – Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #1a1a24;
+      --accent: #7c6ff7;
+      --accent2: #a78bfa;
+      --text: #e8e8f0;
+      --muted: #9090a8;
+      --border: #2a2a3a;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .logo-icon {
+      width: 52px; height: 52px;
+      background: var(--accent);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+      box-shadow: 0 0 24px rgba(124,111,247,0.4);
+    }
+
+    .logo-name {
+      font-size: 32px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff, var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .lang-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 24px;
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 100;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      padding: 8px 28px;
+      border-radius: 99px;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      box-shadow: 0 0 16px rgba(124,111,247,0.35);
+    }
+
+    .content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .section { display: none; }
+    .section.active { display: block; }
+
+    .updated {
+      display: inline-block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      margin-top: 40px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2:first-of-type { margin-top: 0; }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--accent2);
+      margin: 24px 0 8px;
+    }
+
+    p { color: var(--muted); margin-bottom: 14px; }
+
+    ul {
+      list-style: none;
+      margin-bottom: 16px;
+      padding: 0;
+    }
+
+    ul li {
+      color: var(--muted);
+      padding: 6px 0 6px 24px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '▸';
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .card strong { color: #fff; }
+
+    .highlight {
+      background: linear-gradient(135deg, rgba(124,111,247,0.12), rgba(167,139,250,0.08));
+      border: 1px solid rgba(124,111,247,0.3);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin: 20px 0;
+      color: var(--text);
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      border: 1px solid rgba(124,111,247,0.4);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact-box a {
+      color: var(--accent2);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 17px;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    .contact-box p { margin: 8px 0 0; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">♞</div>
+    <span class="logo-name">Numiq</span>
+  </div>
+  <p>by SincApp Game</p>
+</header>
+
+<div class="lang-tabs">
+  <button class="lang-btn active" onclick="switchLang('tr')">🇹🇷 Türkçe</button>
+  <button class="lang-btn" onclick="switchLang('en')">🇬🇧 English</button>
+</div>
+
+<div class="content">
+
+  <!-- TÜRKÇE -->
+  <div class="section active" id="tr">
+    <span class="updated">📅 Son güncelleme: Haziran 2025</span>
+
+    <h2>Gizlilik Politikası</h2>
+    <p>Bu gizlilik politikası, <strong>SincApp Game</strong> tarafından geliştirilen <strong>Numiq</strong> uygulamasının kişisel verilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklamaktadır.</p>
+
+    <h2>Topladığımız Bilgiler</h2>
+
+    <h3>1. Kullanıcı Hesabı Bilgileri</h3>
+    <p>Liderlik tablosuna katılmak için kullanıcı adı oluşturabilirsiniz. Bu kapsamda şunlar toplanabilir:</p>
+    <ul>
+      <li>Kullanıcı adı (takma ad)</li>
+      <li>Oyun skoru ve level bilgisi</li>
+      <li>Oyun istatistikleri (tamamlanan bulmacalar, süre vb.)</li>
+    </ul>
+
+    <h3>2. Reklam Verileri (Google AdMob)</h3>
+    <div class="card">
+      <p>Uygulamamız <strong>Google AdMob</strong> kullanmaktadır. AdMob, ilgi alanlarınıza uygun reklamlar göstermek amacıyla aşağıdaki verileri toplayabilir:</p>
+      <ul>
+        <li>Reklam etkileşim verileri</li>
+        <li>Cihaz tanımlayıcıları (Advertising ID)</li>
+        <li>Yaklaşık konum bilgisi</li>
+        <li>Uygulama kullanım istatistikleri</li>
+      </ul>
+      <p style="margin-top:8px;">AdMob gizlilik politikası: <a href="https://policies.google.com/privacy" target="_blank" style="color:var(--accent2);">policies.google.com/privacy</a></p>
+    </div>
+
+    <h3>3. Otomatik Toplanan Veriler</h3>
+    <ul>
+      <li>Cihaz modeli ve işletim sistemi sürümü</li>
+      <li>Uygulama çökme raporları</li>
+      <li>Oyun oturumu süreleri</li>
+    </ul>
+
+    <h2>Verileri Nasıl Kullanıyoruz?</h2>
+    <ul>
+      <li>Oyun deneyimini geliştirmek</li>
+      <li>Liderlik tablosunu oluşturmak ve güncel tutmak</li>
+      <li>Reklam göstermek (AdMob aracılığıyla)</li>
+      <li>Hataları tespit edip düzeltmek</li>
+      <li>Uygulama performansını analiz etmek</li>
+    </ul>
+
+    <h2>Veri Paylaşımı</h2>
+    <p>Kişisel verilerinizi üçüncü taraflarla <strong>satmıyoruz</strong>. Veriler yalnızca şu amaçlarla paylaşılabilir:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> – reklam hizmetleri için</li>
+      <li><strong>Yasal zorunluluklar</strong> – mahkeme kararı veya yasal yükümlülük durumunda</li>
+    </ul>
+
+    <h2>Çocukların Gizliliği</h2>
+    <div class="highlight">
+      Numiq, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Eğer ebeveyn veya vasi olarak çocuğunuzun veri paylaştığını fark ederseniz, lütfen bizimle iletişime geçin.
+    </div>
+
+    <h2>Veri Güvenliği</h2>
+    <p>Verilerinizin güvenliğini sağlamak için endüstri standardı güvenlik önlemleri kullanıyoruz. Ancak internet üzerinden hiçbir veri iletiminin %100 güvenli olmadığını belirtiriz.</p>
+
+    <h2>Haklarınız</h2>
+    <ul>
+      <li>Verilerinize erişim talep etme</li>
+      <li>Verilerinizin silinmesini talep etme</li>
+      <li>Reklam kişiselleştirmeyi devre dışı bırakma (cihaz ayarlarından)</li>
+      <li>Liderlik tablosundan hesabınızı silme</li>
+    </ul>
+
+    <h2>Bu Politikadaki Değişiklikler</h2>
+    <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğunda uygulama içi bildirim veya bu sayfada duyuru yapılacaktır.</p>
+
+    <div class="contact-box">
+      <p style="color:var(--muted); font-size:14px; margin-bottom:8px;">Sorularınız için</p>
+      <a href="mailto:alikocakinfo@gmail.com">alikocakinfo@gmail.com</a>
+      <p>SincApp Game</p>
+    </div>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="section" id="en">
+    <span class="updated">📅 Last updated: June 2025</span>
+
+    <h2>Privacy Policy</h2>
+    <p>This privacy policy describes how <strong>SincApp Game</strong> collects, uses, and protects your personal data in the <strong>Numiq</strong> application.</p>
+
+    <h2>Information We Collect</h2>
+
+    <h3>1. User Account Information</h3>
+    <p>You may create a username to participate in the leaderboard. We may collect:</p>
+    <ul>
+      <li>Username (nickname)</li>
+      <li>Game score and level progress</li>
+      <li>Game statistics (completed puzzles, time, etc.)</li>
+    </ul>
+
+    <h3>2. Advertising Data (Google AdMob)</h3>
+    <div class="card">
+      <p>Our app uses <strong>Google AdMob</strong> to display ads. AdMob may collect the following to serve relevant ads:</p>
+      <ul>
+        <li>Ad interaction data</li>
+        <li>Device identifiers (Advertising ID)</li>
+        <li>Approximate location</li>
+        <li>App usage statistics</li>
+      </ul>
+      <p style="margin-top:8px;">AdMob privacy policy: <a href="https://policies.google.com/privacy" target="_blank" style="color:var(--accent2);">policies.google.com/privacy</a></p>
+    </div>
+
+    <h3>3. Automatically Collected Data</h3>
+    <ul>
+      <li>Device model and OS version</li>
+      <li>Crash reports</li>
+      <li>Session duration</li>
+    </ul>
+
+    <h2>How We Use Your Data</h2>
+    <ul>
+      <li>To improve the gameplay experience</li>
+      <li>To maintain and update the leaderboard</li>
+      <li>To display advertisements (via AdMob)</li>
+      <li>To detect and fix bugs</li>
+      <li>To analyze app performance</li>
+    </ul>
+
+    <h2>Data Sharing</h2>
+    <p>We do <strong>not sell</strong> your personal data. Data may only be shared with:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> – for advertising services</li>
+      <li><strong>Legal obligations</strong> – when required by law or court order</li>
+    </ul>
+
+    <h2>Children's Privacy</h2>
+    <div class="highlight">
+      Numiq does not knowingly collect personal data from children under 13. If you are a parent or guardian and believe your child has shared data with us, please contact us immediately.
+    </div>
+
+    <h2>Data Security</h2>
+    <p>We use industry-standard security measures to protect your data. However, no method of transmission over the internet is 100% secure.</p>
+
+    <h2>Your Rights</h2>
+    <ul>
+      <li>Request access to your data</li>
+      <li>Request deletion of your data</li>
+      <li>Opt out of personalized ads (via device settings)</li>
+      <li>Delete your account from the leaderboard</li>
+    </ul>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. We will notify users of significant changes via in-app notification or an update on this page.</p>
+
+    <div class="contact-box">
+      <p style="color:var(--muted); font-size:14px; margin-bottom:8px;">For any questions</p>
+      <a href="mailto:alikocakinfo@gmail.com">alikocakinfo@gmail.com</a>
+      <p>SincApp Game</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 SincApp Game · Numiq · All rights reserved
+</footer>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
